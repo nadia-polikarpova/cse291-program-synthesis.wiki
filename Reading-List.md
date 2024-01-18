@@ -12,7 +12,6 @@ Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Sy
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLScXZP7oUo5mpbTpAc6vvvOFdL1-2lM3G3CJV8RrtMa13l2HFA/viewform?usp=sf_link)
 
-<!--
 ### Week 3: Euphony
 
 Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Program Synthesis usingLearned Probabilistic Models](https://www.cis.upenn.edu/~alur/PLDI18.pdf). PLDI'18
@@ -26,8 +25,9 @@ Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Prog
 
 - Consider Theorem 3.7. Give an example of sentential forms `n_i`, `n_j` and set of points `pts` such that `n_i` and `n_j` are equivalent on `pts` but not weakly equivalent.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdnmEe7vHCVLWgda1UJTiJo5htPbPgauFfuFUE7HUfcbwRZ4w/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfCyb81Y7oJZLqaLmri8YKIhM8m79agsWYy1UJGZld5USZMiA/viewform?usp=sf_link)
 
+<!--
 ### Week 4: BlinkFill
 
 Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic String Transformations](http://www.vldb.org/pvldb/vol9/p816-singh.pdf). VLDB'16
