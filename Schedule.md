@@ -10,24 +10,24 @@
 |Thu<br/> 1/18  | Search space pruning: top-down constraint propagation. Condition abduction. EUSolver discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)
 |Fri<br/> 1/19  | | Teams |
 |Tue<br/> 1/23  | Search space prioritization. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
-|Wed<br/> 1/24  | <!--[Euphony](Reading-List#week-3-euphony)--> | | 
+|Wed<br/> 1/24  | [Euphony](Reading-List#week-3-euphony) | | 
 |Thu<br/> 1/25  | Euphony discussion. Framework demos. Suggested project ideas. | |
 |Tue<br/> 1/30  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
-|Wed<br/> 1/31   | <!--[BlinkFill](Reading-List#week-4-blinkfill)--> | | 
+|Wed<br/> 1/31   | [BlinkFill](Reading-List#week-4-blinkfill) | | 
 |Thu<br/> 2/1   | BlinkFill discussion.  | |
 |Fri<br/> 2/2   | | Proposal |
 |Tue<br/> 2/6   | Stochastic search, MCMC. Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf) <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
-|Wed<br/> 2/7   | <!--[Brahma](Reading-List#week-5-brahma)--> | | 
+|Wed<br/> 2/7   | [Brahma](Reading-List#week-5-brahma) | | 
 |Thu<br/> 2/8   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 | |**Module II: Synthesizing Complex Programs** | |
 |Tue<br/> 2/13  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| |
-|Wed<br/> 2/14  | <!--[Sketch](Reading-List#week-6-sketch)--> | | 
+|Wed<br/> 2/14  | [Sketch](Reading-List#week-6-sketch) | | 
 |Thu<br/> 2/15  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
 |Tue<br/> 2/20  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
-|Wed<br/> 2/21  | <!--[Synquid](Reading-List#week-7-synquid)--> | | 
+|Wed<br/> 2/21  | [Synquid](Reading-List#week-7-synquid) | | 
 |Thu<br/> 2/22  | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
 |Tue<br/> 2/27  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
-|Wed<br/> 2/28  | <!--[SuSLik](Reading-List#week-8-suslik)--> | | 
+|Wed<br/> 2/28  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/29  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 | |**Module III: Advanced Topics** | |
 |Tue<br/> 3/5   | User interaction in synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  |
