@@ -27,21 +27,22 @@ Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Prog
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfCyb81Y7oJZLqaLmri8YKIhM8m79agsWYy1UJGZld5USZMiA/viewform?usp=sf_link)
 
-<!--
+
 ### Week 4: BlinkFill
 
 Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic String Transformations](http://www.vldb.org/pvldb/vol9/p816-singh.pdf). VLDB'16
 
 **Questions:**
 - What does BlinkFill use as behavioral constraints? Structural constraints? Search strategy?
-- What is the main technical insight of BlinkFill wrt FlashFill?
 - Write a program in the BlinkFill DSL (`L_s`) that extracts conference acronyms and years; the program should satisfy the following examples:
     - "Programming Language Design and Implementation (PLDI), 2019, Phoenix AZ" -> "PLDI 2019"
     - "Principles of Programming Languages (POPL), 2020, New Orleans LA" -> "POPL 2020",    
-- As described in the paper, the position expressions of the BlinkFill DSL only support matching a single token from Table 1, e.g. `C`. Could we extend the algorithm to support sequences of tokens, e.g. `C ws $` to match caps followed by whitespace follows by end of string? How would this change the construction and intersection of input data graphs (use Fig 6 as an example).
+- How does BlinkFill use the IDG to help synthesis? (Is it used for pruning or prioritization? Does it make things faster or does it make the results better?)
+- Why can BlinkFill "afford" to use constant tokens in its regexes and FlashFill cannot?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeWyOi4hNCuZL6zlcgWbPBw5NW0I1zLmgPR4stLkjNYiWHogQ/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeLK3NCLwSgLo5M5jujB_NcGCkB3W1bhcyqPqSOQpTEvL-xQA/viewform?usp=sf_link)
 
+<!--
 ### Week 5: Brahma
 
 Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis of loop-free programs](http://www.csl.sri.com/users/tiwari/papers/pldi2011-bitvector.pdf). PLDI'11
