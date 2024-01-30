@@ -42,18 +42,19 @@ Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic S
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeLK3NCLwSgLo5M5jujB_NcGCkB3W1bhcyqPqSOQpTEvL-xQA/viewform?usp=sf_link)
 
-<!--
 ### Week 5: Brahma
 
 Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis of loop-free programs](http://www.csl.sri.com/users/tiwari/papers/pldi2011-bitvector.pdf). PLDI'11
 
 **Questions:**
 - What does Brahma use as behavioral constraints? Structural constraints? Search strategy?
-- Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
+- Brahma's SMT encoding has an integer variable *per component*, which denotes the line where the component is to be placed. An alternative encoding is to have an integer variable *per line*, which denotes which component is to be placed into that line. Compare these two alternatives in terms of the size of the search space and the amount if domain knowledge they require. When should I prefer one over the other?
 - Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
+- Does the CEGIS loop in Fig 2 still work if the component specifications in $\phi_{lib}$ are imprecise? E.g. you can assume that one of the components has a trivial specification `true`.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSd7rZWVoRsLD71csZTlfP-iVThhpLKtaCUycElCmIeGs-p_eg/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdXCBxKLPUFWFh6i7QqT1kOoEBlwRkWpbM6f8Ni-Rr4fCnI0A/viewform?usp=sf_link)
 
+<!--
 ### Week 6: Sketch
 Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/10.1007%2Fs10009-012-0249-7.pdf). STTT’13
 
