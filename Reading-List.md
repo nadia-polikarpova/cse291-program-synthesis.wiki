@@ -48,7 +48,7 @@ Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis
 
 **Questions:**
 - What does Brahma use as behavioral constraints? Structural constraints? Search strategy?
-- Brahma's SMT encoding has an integer variable *per component*, which denotes the line where the component is to be placed. An alternative encoding is to have an integer variable *per line*, which denotes which component is to be placed into that line. Compare these two alternatives in terms of the size of the search space and the amount if domain knowledge they require. When should I prefer one over the other?
+- Brahma's SMT encoding has an integer variable *per component*, which denotes the line where the component is to be placed. An alternative encoding is to have an integer variable *per line*, which denotes which component is to be placed into that line. Compare these two alternatives in terms of the size of the search space and the amount of domain knowledge they require. When should I prefer one over the other?
 - Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
 - Does the CEGIS loop in Fig 2 still work if the component specifications in $\phi_{lib}$ are imprecise? E.g. you can assume that one of the components has a trivial specification `true`.
 
