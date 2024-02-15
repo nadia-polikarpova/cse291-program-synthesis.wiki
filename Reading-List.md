@@ -65,8 +65,6 @@ Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSc7OE4GZdpEOeEGIrp1zB4KorRPc9gy_U5nEXDNE-Hz1dpWcw/viewform?usp=sf_link)
 
-<!--
-
 ### Week 7: Synquid
 Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Polymorphic Refinement Types](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi16.pdf). PLDI’16
 
@@ -79,8 +77,9 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
   1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}` 
 - Compare Synquid's condition abduction mechanism to the one from EUSolver.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdnXlYqW7cEuPWSJHcwvwbQw3Jam-z5ZMjn_7zSuHJwuNSnaQ/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdWNc2Z9zPw4CNYzus-s5ae8n63rfZlr2d2dSn0Ny0_4g5H9Q/viewform?usp=sf_link)
 
+<!--
 ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
 
