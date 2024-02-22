@@ -79,7 +79,7 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdWNc2Z9zPw4CNYzus-s5ae8n63rfZlr2d2dSn0Ny0_4g5H9Q/viewform?usp=sf_link)
 
-<!--
+
 ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
 
@@ -88,7 +88,9 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 - Consider Frame rules in Fig. 1. This rule in general would not be sound if our programming language had mutable variables and assignment statements (such as `x := 1`). Why not? Give an example of a specification where it would be incorrect to apply the Frame rule in such an extended language.
 - Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdaOiDNNXvfnxz1rOwBjBVLwe6vJsU58rt7YOgWqk9NJfnkAw/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSestbJA2579fCl6B3LNsxchYUFIWhV2T0l0rLVo3HP639cnEQ/viewform?usp=sf_link)
+
+<!--
 
 ### Week 9: Regae
 
