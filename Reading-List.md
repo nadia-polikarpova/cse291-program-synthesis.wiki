@@ -90,8 +90,6 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSestbJA2579fCl6B3LNsxchYUFIWhV2T0l0rLVo3HP639cnEQ/viewform?usp=sf_link)
 
-<!--
-
 ### Week 9: Regae
 
 Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
@@ -103,7 +101,9 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 - Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
 - In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLScRPWqTEaIpf8_HFkbRjTE11SxvXQECMgVTjgZ9MPDDUGyXjw/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdtH6IrtVNusVL7DxaQIJ_3X0zkZM4Lru-TQTKrgsj1LcazJw/viewform?usp=sf_link)
+
+<!--
 
 ### Week 10: Neural
 
