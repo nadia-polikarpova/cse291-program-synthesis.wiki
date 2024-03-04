@@ -103,6 +103,16 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdtH6IrtVNusVL7DxaQIJ_3X0zkZM4Lru-TQTKrgsj1LcazJw/viewform?usp=sf_link)
 
+### Week 10: SatLM
+
+Xi Ye, Qiaochu Chen, Isil Dillig, Greg Durrett:
+[SatLM: Satisfiability-Aided Language Models Using Declarative Prompting](https://arxiv.org/abs/2305.09656). NeurIPS'23
+
+**Questions**
+
+TBD
+
+
 <!--
 
 ### Week 10: Neural
