@@ -110,8 +110,11 @@ Xi Ye, Qiaochu Chen, Isil Dillig, Greg Durrett:
 
 **Questions**
 
-TBD
+- Consider the task in Fig 3. Write down the constraints in "SAT Solution" using the actual Z3Py interface and obtain the value of `joe_height` from Z3.
+- Extend your code from the previous question to check for ambiguity. I.e. your code should be able to return the solution, UNSAT, or AMBIG.
+- How could you improve the success rate of SATLM (e.g. by considering multiple LLM outputs or incorporating the feedback from the solver)?
 
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSc1bjVWf-t_KARSOXaepRvHU1w1K9yGktKKPXM3mx3F9Q_q5Q/viewform?usp=sf_link)
 
 <!--
 
