@@ -31,10 +31,10 @@
 |Thu<br/> 2/29  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 | |**Module III: Advanced Topics** | |
 |Tue<br/> 3/5   | User interaction in synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  |
-|Wed<br/> 3/6   | <!--[Regae](Reading-List#week-9-regae)-->  | | 
+|Wed<br/> 3/6   | [Regae](Reading-List#week-9-regae)  | | 
 |Thu<br/> 3/7   | User interaction in synthesis (cont.) | |
 |Tue<br/> 3/12  | Neural and Neuro-Symbolic synthesis.| |
-|Wed<br/> 3/13  | <!--[Neural](Reading-List#week-10-neural)--> | | 
+|Wed<br/> 3/13  | [SatLM](Reading-List#week-10-satlm) | | 
 |Thu<br/> 3/14  |  Neural and Neuro-Symbolic synthesis (cont.) | |
 |Tue<br/> 3/19<br/> 3-6pm |*Project Presentations*.| Presentation |
 |Fri<br/> 3/22 | | Report |
